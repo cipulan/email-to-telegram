@@ -1,0 +1,29 @@
+{
+  "name": "email-to-telegram",
+  "version": "1.0.0",
+  "description": "Send Received Email to Telegram Channel",
+  "main": "src/index.js",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "test": "node test-parse.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cipulan/email-to-telegram.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/cipulan/email-to-telegram/issues"
+  },
+  "homepage": "https://github.com/cipulan/email-to-telegram#readme",
+  "dependencies": {
+    "postal-mime": "^2.7.3"
+  },
+  "devDependencies": {
+    "wrangler": "^4.71.0"
+  }
+}
